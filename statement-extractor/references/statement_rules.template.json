@@ -1,0 +1,22 @@
+{
+  "digital": [
+    { "name": "ChatGPT/OpenAI", "regex": "CHATGPT\\s+SUBSCRIPTION|\\bOPENAI\\b" },
+    { "name": "DigitalOcean", "regex": "DIGITALOCEAN" },
+    { "name": "Twitter/X", "regex": "TWITTER\\s+PAID\\s+FEATURES|\\bX\\.COM\\b|\\bTWITTER\\b" },
+    { "name": "Ezoic", "regex": "EZOIC\\s+PREMIUM" },
+    { "name": "Ubersuggest", "regex": "UBERSUGGEST" },
+    { "name": "Amazon Prime", "regex": "AMAZON\\.CA\\s+PRIME\\s+MEMBER|PRIME\\s+MEMBER" },
+    { "name": "Microsoft", "regex": "MICROSOFT\\*MICROSOFT|\\bMICROSOFT\\b" },
+    { "name": "Namecheap", "regex": "NAME[-\\s]*CHEAP(?:\\.COM)?" },
+    { "name": "Typeform", "regex": "TYPEFORM" },
+    { "name": "ElevenLabs", "regex": "ELEVEN\\s*LABS|ELEVENLABS" },
+    { "name": "Grammarly", "regex": "GRAMMARLY" },
+    { "name": "Retell AI", "regex": "RETELL" },
+    { "name": "Paperspace", "regex": "PAPERSPACE" },
+    { "name": "Medium", "regex": "\\bMEDIUM\\b" }
+  ],
+  "interest": [
+    { "name": "Total Interest", "regex": "TOTAL\\s+INTEREST\\s+THIS\\s+PERIOD" },
+    { "name": "Total Interest", "regex": "PLC\\s+INTEREST\\s+CHARGED" }
+  ]
+}
